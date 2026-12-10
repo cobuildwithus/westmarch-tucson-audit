@@ -1,0 +1,12 @@
+{
+  "slug": "tucson-audit",
+  "nodeId": "tucson-audit",
+  "title": "Tucson spending audit",
+  "shortLabel": "Tucson audit",
+  "question": "Where does Tucson's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-tucson-audit",
+  "benchmarkToolsSha": null
+}
